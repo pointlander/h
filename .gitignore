@@ -1,0 +1,14 @@
+# bend <file.bend> -o <out>
+*.gpu
+dist/
+
+# Local builds of this program
+/oracle
+/oracle.c
+/oracle.js
+/oracle.mjs
+/oracle.o
+
+# OS and editor
+.DS_Store
+*~
